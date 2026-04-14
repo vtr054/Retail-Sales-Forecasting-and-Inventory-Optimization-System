@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Data Files (Crucial: Git cannot handle files > 100MB)
+data/*.csv
+!data/README.md
+
+# Outputs
+outputs/*.png
+outputs/*.jpg
+
+# IDEs
+.vscode/
+.idea/
