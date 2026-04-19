@@ -73,7 +73,3 @@ Detailed inventory metrics per family, allowing for specific stock-buffer strate
 *   **Streamlit UI**: A live dashboard for warehouse managers.
 
 ---
-
-## 👤 Author
-**Your Name**
-*   [LinkedIn](https://www.linkedin.com/in/yourprofile)
